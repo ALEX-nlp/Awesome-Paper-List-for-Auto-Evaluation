@@ -34,6 +34,9 @@ Dynamic benchmarks aim at continuously updating of the testing data, offering a 
 248 NeurIPS 2023 *Yuzhen Huang, Yuzhuo Bai, et al.*, **“C-eval: A multi-level multi-discipline chinese evaluation suite for foundation models”**[[HOME Page]](https://proceedings.neurips.cc/paper_files/paper/2023/hash/c6ec1844bec96d6d32ae95ae694e23d8-Abstract-Datasets_and_Benchmarks.html)[[PDF]](https://proceedings.neurips.cc/paper_files/paper/2023/file/c6ec1844bec96d6d32ae95ae694e23d8-Paper-Datasets_and_Benchmarks.pdf)
 
 
+249 Findings of EMNLP 2024 *Roy Xie, Chengxuan Huang, Junlin Wang, Bhuwan Dhingra*, **“Adversarial Math Word Problem Generation”** [[HOME Page]](https://aclanthology.org/2024.findings-emnlp.292/) [[PDF]](https://aclanthology.org/2024.findings-emnlp.292.pdf)
+
+
 
 
 ## Automated Dataset Curation
